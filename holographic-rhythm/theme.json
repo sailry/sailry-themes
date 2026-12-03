@@ -3,7 +3,7 @@
   "id": "holographic-rhythm",
   "name": "Holographic Rhythm",
   "description": "An original virtual idol above a holographic night city, with cyan and pink accents",
-  "package_version": "0.2.7",
+  "package_version": "0.2.8",
   "license": {
     "author": "Sailry",
     "name": "Apache-2.0",
@@ -86,7 +86,12 @@
         "button.primary.background": "#173A58",
         "button.primary.foreground": "#FFFFFF",
         "button.primary.hover.background": "#224D6F",
-        "button.primary.active.background": "#102C45"
+        "button.primary.active.background": "#102C45",
+        "chart.1": "#BE7106",
+        "chart.2": "#1285B5",
+        "chart.3": "#128564",
+        "chart.4": "#6B4EC7",
+        "chart.5": "#D4488D"
       }
     },
     "composer": {
@@ -183,12 +188,6 @@
       "assistant": {
         "foreground": "#142D48"
       }
-    },
-    "wordmark": {
-      "foreground": "#1B9AC6",
-      "gradient": "#CF4FA0",
-      "glow": "#6E52D1",
-      "base": 0.92
     },
     "assets": {
       "background.window": {
@@ -467,7 +466,12 @@
         "button.primary.background": "#EDF6FF",
         "button.primary.foreground": "#142D48",
         "button.primary.hover.background": "#FFFFFF",
-        "button.primary.active.background": "#CADDEF"
+        "button.primary.active.background": "#CADDEF",
+        "chart.1": "#F6A83B",
+        "chart.2": "#52D0F7",
+        "chart.3": "#48DCA8",
+        "chart.4": "#B394FF",
+        "chart.5": "#F77CC2"
       }
     },
     "composer": {
@@ -572,12 +576,6 @@
       "assistant": {
         "foreground": "#F2F7FF"
       }
-    },
-    "wordmark": {
-      "foreground": "#3FD9FF",
-      "gradient": "#FF6AD5",
-      "glow": "#C9A8FF",
-      "base": 1
     },
     "assets": {
       "background.window": {

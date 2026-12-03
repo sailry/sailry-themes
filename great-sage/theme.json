@@ -2,8 +2,8 @@
   "version": 1,
   "id": "great-sage",
   "name": "Great Sage",
-  "description": "A theme inspired by the Great Sage, with golden accents and ink landscapes",
-  "package_version": "0.1.9",
+  "description": "Golden accents and ink landscapes inspired by the Great Sage",
+  "package_version": "0.1.10",
   "license": {
     "author": "Sailry",
     "name": "Apache-2.0",
@@ -16,13 +16,14 @@
       "colors": {
         "background": "#F0E6D2",
         "foreground": "#32281E",
-        "muted.foreground": "#736351",
+        "muted.foreground": "#5C4B38",
         "title_bar.background": "#EDE3D2",
         "sidebar.background": "#F0E7D9",
         "sidebar.foreground": "#32281E",
         "muted.background": "#FFFAF2",
         "group_box.background": "#FFF8EB",
         "group_box.foreground": "#32281E",
+        "group_box.title.foreground": "#4E3B26",
         "popover.background": "#F3E8D3",
         "popover.foreground": "#32281E",
         "border": "#8B641F24",
@@ -64,7 +65,21 @@
         "secondary.foreground": "#533C1D",
         "secondary.hover.background": "#DCC59A99",
         "switch.thumb.background": "#FFF8ED",
-        "switch.background": "#796D5F"
+        "switch.background": "#796D5F",
+        "list.background": "#FAF1E1E6",
+        "list.hover.background": "#8B641F14",
+        "table.background": "#FAF1E1E6",
+        "selection.background": "#8B641F33",
+        "caret": "#32281E",
+        "scrollbar.thumb.hover.background": "#8B641F8C",
+        "slider.background": "#8B641F",
+        "slider.thumb.background": "#FFF8ED",
+        "progress.bar.background": "#8B641F",
+        "chart.1": "#B06A08",
+        "chart.2": "#2B78C9",
+        "chart.3": "#127D57",
+        "chart.4": "#6B42A8",
+        "chart.5": "#CC4B72"
       }
     },
     "composer": {
@@ -246,12 +261,6 @@
         "opacity": 0.08
       }
     },
-    "wordmark": {
-      "foreground": "#9A6A18",
-      "gradient": "#A3301E",
-      "glow": "#C98A2E",
-      "base": 0.85
-    },
     "new_session": {
       "background": "#9E2A1C",
       "gradient": "#B8402A",
@@ -357,13 +366,14 @@
       "colors": {
         "background": "#10100FE6",
         "foreground": "#F2E6CF",
-        "muted.foreground": "#AFA08A",
+        "muted.foreground": "#C4B49A",
         "title_bar.background": "#201815",
         "sidebar.background": "#241B16",
         "sidebar.foreground": "#F2E6CF",
         "muted.background": "#2B231BDC",
         "group_box.background": "#2A231D",
         "group_box.foreground": "#F2E6CF",
+        "group_box.title.foreground": "#E3CCA0",
         "popover.background": "#2D251E",
         "popover.foreground": "#F2E6CF",
         "border": "#D8AE5624",
@@ -405,7 +415,21 @@
         "secondary.foreground": "#E5D0A3",
         "secondary.hover.background": "#6B502C70",
         "switch.thumb.background": "#21180D",
-        "switch.background": "#87705A"
+        "switch.background": "#87705A",
+        "list.background": "#241D17E6",
+        "list.hover.background": "#D8AE561A",
+        "table.background": "#241D17E6",
+        "selection.background": "#D8AE5644",
+        "caret": "#F2E6CF",
+        "scrollbar.thumb.hover.background": "#D8AE568C",
+        "slider.background": "#D8AE56",
+        "slider.thumb.background": "#F5E8CE",
+        "progress.bar.background": "#D8AE56",
+        "chart.1": "#E8A334",
+        "chart.2": "#72B2F7",
+        "chart.3": "#1FB582",
+        "chart.4": "#A27EEB",
+        "chart.5": "#F57D9B"
       }
     },
     "composer": {
@@ -586,12 +610,6 @@
         "tile_size": 256,
         "opacity": 0.12
       }
-    },
-    "wordmark": {
-      "foreground": "#F2CB75",
-      "gradient": "#D2482C",
-      "glow": "#E89A3C",
-      "base": 0.9
     },
     "new_session": {
       "background": "#8E2318",

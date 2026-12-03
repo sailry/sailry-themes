@@ -3,7 +3,7 @@
   "id": "ink-dragon",
   "name": "Gilded Ink Dragon",
   "description": "Modern ink mountains crowned by a silver dragon, with restrained gold foil accents",
-  "package_version": "0.1.3",
+  "package_version": "0.1.4",
   "license": {
     "author": "Sailry",
     "name": "Apache-2.0",
@@ -29,6 +29,7 @@
         "sidebar.accent.foreground": "#171B20",
         "group_box.background": "#F1F3F5E8",
         "group_box.foreground": "#171B20",
+        "group_box.title.foreground": "#29313B",
         "popover.background": "#F1F3F5",
         "popover.foreground": "#171B20",
         "border": "#75808E50",
@@ -65,16 +66,28 @@
         "tab.active.foreground": "#0F141A",
         "tab_bar.background": "#CBD0D688",
         "tab_bar.segmented.background": "#737F8D",
+        "list.background": "#F1F3F5E8",
         "list.hover.background": "#29313B14",
         "list.active.background": "#74839424",
         "list.active.border": "#75808E60",
+        "table.background": "#F1F3F5E8",
         "table.hover.background": "#29313B14",
         "table.active.background": "#74839424",
         "table.active.border": "#75808E60",
         "selection.background": "#74839430",
+        "caret": "#171B20",
         "scrollbar.thumb.background": "#414B5850",
+        "scrollbar.thumb.hover.background": "#414B5888",
+        "slider.background": "#4B5665",
+        "slider.thumb.background": "#F4F6F8",
+        "progress.bar.background": "#28323D",
         "switch.thumb.background": "#F1F3F5",
-        "switch.background": "#707B89"
+        "switch.background": "#707B89",
+        "chart.1": "#9E6E16",
+        "chart.2": "#2D73B5",
+        "chart.3": "#117556",
+        "chart.4": "#684BA8",
+        "chart.5": "#C84D74"
       }
     },
     "composer": {
@@ -243,10 +256,6 @@
         "opacity": 0.25
       }
     },
-    "wordmark": {
-      "foreground": "#20262D",
-      "glow": "#A9823A"
-    },
     "messages": {
       "user": {
         "background": "#EDF0F3DF",
@@ -344,6 +353,7 @@
         "sidebar.accent.foreground": "#EDEFF1",
         "group_box.background": "#252B32E8",
         "group_box.foreground": "#EDEFF1",
+        "group_box.title.foreground": "#D5DCE4",
         "popover.background": "#292F36",
         "popover.foreground": "#EDEFF1",
         "border": "#9AA6B430",
@@ -380,16 +390,28 @@
         "tab.active.foreground": "#FFFFFF",
         "tab_bar.background": "#252C3588",
         "tab_bar.segmented.background": "#667482",
+        "list.background": "#232930E8",
         "list.hover.background": "#C2CAD518",
         "list.active.background": "#C1CBD828",
         "list.active.border": "#9AA6B448",
+        "table.background": "#232930E8",
         "table.hover.background": "#C2CAD518",
         "table.active.background": "#C1CBD828",
         "table.active.border": "#9AA6B448",
         "selection.background": "#C1CBD840",
+        "caret": "#F4F6F8",
         "scrollbar.thumb.background": "#A9B0BB50",
+        "scrollbar.thumb.hover.background": "#A9B0BB88",
+        "slider.background": "#BEC8D4",
+        "slider.thumb.background": "#F4F6F8",
+        "progress.bar.background": "#CED5DE",
         "switch.thumb.background": "#181C21",
-        "switch.background": "#707B89"
+        "switch.background": "#707B89",
+        "chart.1": "#DFAF58",
+        "chart.2": "#74B0E8",
+        "chart.3": "#2CB28B",
+        "chart.4": "#A286E3",
+        "chart.5": "#ED819E"
       }
     },
     "composer": {
@@ -557,10 +579,6 @@
         "height": 32,
         "opacity": 0.25
       }
-    },
-    "wordmark": {
-      "foreground": "#DBDEE3",
-      "glow": "#D4B67B"
     },
     "messages": {
       "user": {

@@ -5,11 +5,11 @@
       "id": "great-sage",
       "path": "great-sage",
       "name": "Great Sage",
-      "package_version": "0.1.9",
+      "package_version": "0.1.10",
       "author": "Sailry",
       "license": "Apache-2.0",
-      "description": "A theme inspired by the Great Sage, with golden accents and ink landscapes",
-      "digest": "sha256:701684b7d31a7582a937eae464658d7cb4d04eece399c51cdc9c525c25f3b5c2",
+      "description": "Golden accents and ink landscapes inspired by the Great Sage",
+      "digest": "sha256:a42c379c00afa05f4638cf184336a84fcf7d6997f45bc27102a74dc250ba345e",
       "resources": [
         {
           "path": "assets/background.png",
@@ -68,8 +68,8 @@
         },
         {
           "path": "theme.json",
-          "bytes": 28833,
-          "digest": "sha256:bd26ec527e379c1bab510f026310cd304f1800cb7a18b900ec69fd7367c759fe"
+          "bytes": 29739,
+          "digest": "sha256:dea0760011238dcaec27bb9e00c1844594fb0daf8545f410e248b3e82bf4c0f6"
         }
       ],
       "modes": [
@@ -96,11 +96,11 @@
       "id": "holographic-rhythm",
       "path": "holographic-rhythm",
       "name": "Holographic Rhythm",
-      "package_version": "0.2.7",
+      "package_version": "0.2.8",
       "author": "Sailry",
       "license": "Apache-2.0",
       "description": "An original virtual idol above a holographic night city, with cyan and pink accents",
-      "digest": "sha256:db6cddcdc14b8bcba2c52310a33e0d07af3d98479431cc593e89d75f46d83a7a",
+      "digest": "sha256:df772cdfeca3f79452109db5c7310968a7140da4b7b422b51e647e957e757b01",
       "resources": [
         {
           "path": "assets/background-dark.png",
@@ -164,8 +164,8 @@
         },
         {
           "path": "theme.json",
-          "bytes": 32898,
-          "digest": "sha256:e87ca7a9fe072a9b96cacd3446f0b307b1c6e0c6fec8e3c4a7c44354e9e4bcc0"
+          "bytes": 32943,
+          "digest": "sha256:23807752b9dfcb8ab8e30d639b7a53b3526e7f38d6e8ee668bcfb4d51f218995"
         }
       ],
       "modes": [
@@ -192,11 +192,11 @@
       "id": "ink-dragon",
       "path": "ink-dragon",
       "name": "Gilded Ink Dragon",
-      "package_version": "0.1.3",
+      "package_version": "0.1.4",
       "author": "Sailry",
       "license": "Apache-2.0",
       "description": "Modern ink mountains crowned by a silver dragon, with restrained gold foil accents",
-      "digest": "sha256:ade46c0ed3f31c7f99bd2351d74332b04a9cce320e6d4497cc3dfe535f9a36b2",
+      "digest": "sha256:e895f203adf6cb99db19ef59d76d3117ae9982eb501042b4093b5dbaa3b89642",
       "resources": [
         {
           "path": "assets/background-dark.png",
@@ -250,8 +250,8 @@
         },
         {
           "path": "theme.json",
-          "bytes": 27887,
-          "digest": "sha256:b90873c4f895f4423d7b3900d7616c188c673b05a25f82c099008c6a71f4a53b"
+          "bytes": 28721,
+          "digest": "sha256:c64cdb8df04686388409d17ab5f32a3919af79c665efa93247c058ef6fe4a39c"
         }
       ],
       "modes": [
